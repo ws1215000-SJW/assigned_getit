@@ -1,0 +1,77 @@
+body {
+  background-color: #e3eaf6; /* PC 화면일 때 흰색 배경 */
+}
+
+.main_title{
+    text-align: center;
+    margin: 60px 0;
+    color: gray;
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+    gap: 30px;
+}
+.profile_card{
+  width: 350px;
+  margin: 20px;
+  padding: 30px 20px;
+  background: #eaeaea;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-size: 20px;
+  text-align: center;
+}
+
+.profile_img{
+    width: 40%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 50%;
+}
+
+.profile_name{
+    color: blue;
+    font-weight: bold;
+}
+
+.profile_intro{
+    color:gray;
+    line-height: 1.6;
+
+}
+
+.profile_button{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #007BFF;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.profile_button:hover {
+  background: #0056b3;
+  transition: 0.3s;
+}
+
+@media (max-width: 768px) {
+  .profile_card {
+    width: 80%;
+  }
+
+}
+
+@media (max-width: 480px) {
+  .profile_card {
+    width: 90%;
+  }
+  .profile_button{
+    width:100%;
+  }
+}
